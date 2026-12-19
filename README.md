@@ -1,3 +1,3 @@
-# qand store demo
+# قند — Qand
 
-Arabic-first demo storefront built as a portfolio piece. Static site, GitHub Pages. No real orders.
+Arabic-first sweets shop demo (portfolio). Static build, GitHub Pages.

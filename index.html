@@ -1,119 +1,16 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>قند — حلويات شرقية من غزة</title>
-<meta name="description" content="قند: كنافة وبقلاوة ومعمول وغريبة تُصنع كل صباح في غزة، بالربع والنصف كيلو أو بالصينية، مع توصيل لكل مناطق القطاع.">
-<meta name="theme-color" content="#fdf7ee">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23a5751f'/%3E%3Ccircle cx='32' cy='34' r='16' fill='%23fdf7ee'/%3E%3Ccircle cx='32' cy='34' r='7' fill='%23a5751f'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="styles.css?v=5">
+<meta name="description" content="متجر قند: كنافة وبقلاوة ومعمول وغريبة تُصنع كل صباح في غزة. تُباع بالربع والنصف كيلو أو بالصينية، مع توصيل لكل مناطق القطاع." />
+<meta name="theme-color" content="#241408" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23241408'/%3E%3Cpath d='M14 26h36l-4 18a6 6 0 0 1-6 5H24a6 6 0 0 1-6-5z' fill='%23d3a03c'/%3E%3Ccircle cx='32' cy='17' r='5' fill='%236f8452'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="main.css?v=2" />
 </head>
 <body>
-<div class="demo">نموذج تجريبي · متجر وهمي للعرض فقط — لا تُنفَّذ طلبات حقيقية</div>
-
-<header class="top">
-  <div class="top-in">
-    <a class="logo" href="#menu"><span class="logo-ar">قند</span><span class="logo-en">QAND</span></a>
-    <p class="tag">حلويات تُصنع كل صباح في غزة</p>
-    <button class="basket" id="basketBtn" aria-label="افتح السلّة">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h16l-1.6 10.2a2 2 0 0 1-2 1.8H7.6a2 2 0 0 1-2-1.8Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 9a3.5 3.5 0 0 1 7 0" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-      <span>السلّة</span><b id="cnt">٠</b>
-    </button>
-  </div>
-</header>
-
-<main>
-  <section class="hero">
-    <div class="hero-txt">
-      <p class="eyebrow">طازج اليوم · من الفرن إلى الباب</p>
-      <h1>الكنافة تُصنع<br><span>هنا كل صباح.</span></h1>
-      <p class="sub">اثنا عشر صنفًا فقط: كنافة نابلسية بالجبن، بقلاوة بالفستق الحلبي، معمول بالتمر، وغريبة باللوز. تُوزن لك بالربع والنصف كيلو، أو تُطلب صينية كاملة للعزائم.</p>
-      <div class="hero-cta">
-        <a class="btn" href="#menu">اطلب الآن</a>
-        <a class="btn line" href="#trays">شوف الصواني</a>
-      </div>
-      <ul class="chips">
-        <li>توصيل خلال ساعة</li>
-        <li>وزن أمامك</li>
-        <li>حد أدنى ٥٠ ₪</li>
-      </ul>
-    </div>
-    <div class="hero-art">
-      <span class="ring" aria-hidden="true"></span>
-      <img src="hero-STO4NUIA.jpg" alt="صينية كنافة نحاسية مقطّعة، بالجبن والقطر والفستق">
-      <span class="float">١٢ صنف · من ١١ ₪</span>
-    </div>
-  </section>
-
-  <section class="menu" id="menu">
-    <aside class="rail" aria-label="الأصناف">
-      <p class="rail-t">الأصناف</p>
-      <div id="rail"></div>
-      <div class="rail-note">
-        <strong>بالوزن أو بالصينية</strong>
-        <p>الأسعار بالكيلو. اختر الوزن داخل البطاقة ويتغيّر السعر.</p>
-      </div>
-    </aside>
-    <div class="menu-main">
-      <div class="menu-head">
-        <h2>المنيو</h2>
-        <p>كل صنف يُحضَّر في يومه. اطلب قبل الساعة ٤ عصرًا ليوصلك نفس اليوم.</p>
-      </div>
-      <div class="grid" id="grid"></div>
-    </div>
-  </section>
-
-  <section class="trays" id="trays">
-    <div class="trays-head">
-      <h2>صواني للعزائم</h2>
-      <p>تكفي من ٦ إلى ٨ أشخاص · تُسلَّم في صينية نحاسية تُعاد بعدها</p>
-    </div>
-    <div class="rail-x" id="trayRow"></div>
-  </section>
-
-  <section class="steps">
-    <div class="steps-in">
-      <h2>كيف يوصلك قند</h2>
-      <ol>
-        <li><span>١</span><h3>تختار وتوزن</h3><p>تختار الصنف والوزن، والسعر يظهر قبل الإضافة.</p></li>
-        <li><span>٢</span><h3>نُحضّره طازجًا</h3><p>القطر يُسكب بعد الطلب، لا قبله، حتى تبقى الطبقات مقرمشة.</p></li>
-        <li><span>٣</span><h3>توصيل خلال ساعة</h3><p>داخل مدينة غزة، وخلال ساعتين لبقية المناطق.</p></li>
-      </ol>
-    </div>
-  </section>
-</main>
-
-<footer class="foot">
-  <div class="foot-in">
-    <div>
-      <span class="logo-ar">قند</span>
-      <p>حلويات شرقية من غزة. متجر تجريبي للعرض ضمن معرض أعمال.</p>
-    </div>
-    <div>
-      <h3>الأصناف</h3>
-      <a href="#menu">المنيو</a>
-      <a href="#trays">الصواني والهدايا</a>
-    </div>
-    <div>
-      <h3>معلومات</h3>
-      <p>توصيل ١٠ ₪ داخل غزة، مجاني فوق ١٥٠ ₪.</p>
-      <p>الدفع عند الاستلام.</p>
-    </div>
-  </div>
-  <div class="foot-bar"><span>© ٢٠٢٦ قند · نموذج تجريبي</span><span>غزة · فلسطين</span></div>
-</footer>
-
-<div class="scrim" id="scrim" hidden></div>
-<aside class="sheet" id="sheet" aria-label="السلّة" aria-hidden="true">
-  <div class="sheet-grab" aria-hidden="true"></div>
-  <div class="sheet-head">
-    <h2>السلّة</h2>
-    <button class="x" id="closeSheet" aria-label="إغلاق">×</button>
-  </div>
-  <div class="sheet-body" id="sheetBody"></div>
-</aside>
-
-<script src="app.js?v=5"></script>
+<div id="root"></div>
+<script src="main.js?v=2" defer></script>
 </body>
 </html>
