@@ -114,7 +114,7 @@ h1,h2,h3{font-family:'LemonadaAr',system-ui,sans-serif;font-weight:700;margin:0;
 
 .scrim{position:fixed;inset:0;background:rgba(42,26,16,.4);z-index:50;opacity:0;transition:opacity .25s}
 .scrim.on{opacity:1}
-.sheet{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--card);border-radius:22px 22px 0 0;max-height:88vh;display:flex;flex-direction:column;transform:translateY(102%);transition:transform .32s cubic-bezier(.4,0,.2,1);box-shadow:0 -20px 60px rgba(60,35,10,.2);max-width:640px;margin:0 auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;width:100%;z-index:60;background:var(--card);border-radius:22px 22px 0 0;max-height:88vh;display:flex;flex-direction:column;transform:translateY(102%);transition:transform .32s cubic-bezier(.4,0,.2,1);box-shadow:0 -20px 60px rgba(60,35,10,.2);max-width:640px;margin:0 auto}
 .sheet.on{transform:translateY(0)}
 .sheet-grab{width:46px;height:4px;border-radius:99px;background:var(--line);margin:10px auto 0}
 .sheet-head{display:flex;align-items:center;justify-content:space-between;padding:10px 20px 14px;border-bottom:1px solid var(--line)}
